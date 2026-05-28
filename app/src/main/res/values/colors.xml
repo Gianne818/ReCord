@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_blue">#1B263B</color>
+    <color name="muted_green">#8FB394</color>
+    <color name="pale_green">#B8DBBA</color>
+    <color name="off_white">#F8F9F3</color>
+    <color name="slate_gray">#535D6E</color>
+    <color name="lighter_slate_gray">#A0A5AA</color>
+    <color name="moreOffWhite">#EAECE6</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

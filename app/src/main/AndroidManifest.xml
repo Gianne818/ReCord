@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="ReCord"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".screens.welcome.WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".screens.login.LoginActivity" />
+        <activity android:name=".screens.register.RegisterActivity" />
+        <activity android:name=".screens.dashboard.DashboardActivity"/>
+        <activity android:name=".screens.add_record.AddRecordActivity" />
+        <activity android:name=".screens.family_hub.FamilyHubActivity" />
+        <activity android:name=".screens.family_tree.FamilyTreeActivity" />
+        <activity android:name=".screens.memory_vault.MemoryVaultActivity" />
+        <activity android:name=".screens.profile.ProfileActivity" />
+        <activity android:name=".screens.member_profile.MemberProfileActivity"/>
+        <activity android:name=".screens.all_records.AllRecordsActivity"/>
+        <activity android:name=".screens.record_details.RecordDetailsActivity"/>
+        <activity android:name=".screens.profile.MyRecordsActivity"/>
+        <activity android:name=".screens.profile.ViewProfileActivity"/>
+    </application>
+
+</manifest>
